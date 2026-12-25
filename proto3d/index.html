@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>PROTO 3D</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#000;overflow:hidden;font-family:system-ui,sans-serif;color:#eafbff}
+  canvas{display:block}
+  #hud{position:fixed;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;font-size:16px;pointer-events:none}
+  #msg{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;background:rgba(0,0,0,.6);text-align:center}
+  #msg h1{margin:0 0 8px;font-size:34px;color:#00e5ff;text-shadow:0 0 12px #00e5ff}
+  #msg button{padding:10px 24px;font-size:16px;border:0;border-radius:999px;background:#a855f7;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><span id="score">0</span><span id="level">Nivel 1</span></div>
+<div id="msg"><h1>PROTO 3D</h1><p>Atinge pentru a schimba orbita.</p><button id="btn">START</button></div>
+<script type="importmap">
+{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+</script>
+<script type="module" src="game.js"></script>
+</body>
+</html>
