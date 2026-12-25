@@ -1,0 +1,11 @@
+{
+  "id": 2,
+  "sector": 1,
+  "name": "Level 2",
+  "seed": 87,
+  "target_crystals": 5,
+  "obstacle_count": 6,
+  "angular_speed": 2.15,
+  "max_angular_speed": 4.5,
+  "transition_time": 0.15
+}
