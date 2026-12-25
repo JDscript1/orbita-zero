@@ -121,7 +121,7 @@ if (typeof THREE === 'undefined') {
       msg.style.display = 'none';
       state = 'playing';
       lastTime = performance.now();
-      animate();
+      requestAnimationFrame(animate);
     }
 
     function switchOrbit() {
@@ -146,8 +146,9 @@ if (typeof THREE === 'undefined') {
 
     function animate(t) {
       if (state !== 'playing') return;
-      const dt = Math.min((t - lastTime) / 1000, 0.05);
-      lastTime = t;
+      const now = (typeof t === 'number') ? t : performance.now();
+      const dt = Math.min((now - lastTime) / 1000, 0.05);
+      lastTime = now;
 
       angle += angSpeed * dt;
       if (angle > Math.PI * 2) angle -= Math.PI * 2;
