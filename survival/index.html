@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>SURVIVAL</title>
+<style>
+  html,body{margin:0;padding:0;height:100%;background:#0b1a0b;overflow:hidden;font-family:system-ui,sans-serif;color:#eafbea}
+  canvas{display:block;touch-action:none;width:100vw;height:100vh}
+  #hud{position:fixed;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;gap:8px;font-size:14px;pointer-events:none;flex-wrap:wrap}
+  .pill{background:rgba(0,0,0,.45);padding:4px 10px;border-radius:999px}
+  #msg{position:fixed;inset:0;display:none;align-items:center;justify-content:center;flex-direction:column;background:rgba(0,0,0,.6);text-align:center}
+  #msg h1{margin:0 0 8px;font-size:36px;color:#7CFC00}
+  #msg button{padding:10px 24px;font-size:16px;border:0;border-radius:999px;background:#2e7d32;color:#fff;cursor:pointer}
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud">
+  <span class="pill" id="hp">HP 100</span>
+  <span class="pill" id="res">🪵0 🪨0 🍓0</span>
+  <span class="pill" id="time">Zi</span>
+</div>
+<div id="msg"><h1 id="title">SURVIVAL</h1><p id="sub">Supraviețuiește nopții.</p><button id="btn">START</button></div>
+<script src="game.js"></script>
+</body>
+</html>
