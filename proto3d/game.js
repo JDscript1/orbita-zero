@@ -1,6 +1,6 @@
+const canvas = document.getElementById('c');
 import * as THREE from 'three';
 
-const canvas = document.getElementById('c');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
 renderer.setSize(window.innerWidth, window.innerHeight);
 renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
@@ -134,7 +134,6 @@ function switchOrbit() {
   angSpeed = Math.min(angSpeed + 0.2, 4.0);
 }
 
-canvas = document.getElementById('c');
 canvas.addEventListener('touchstart', e => { e.preventDefault(); if (state === 'playing') switchOrbit(); }, { passive: false });
 canvas.addEventListener('mousedown', () => { if (state === 'playing') switchOrbit(); });
 
